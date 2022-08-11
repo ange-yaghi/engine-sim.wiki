@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 * [Where do I download The Engine Simulator?](#faq-download)
 * [How do I launch The Engine Simulator?](#faq-launch)
 * [How do I start and control the engine?](#faq-controls)
