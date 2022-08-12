@@ -81,9 +81,19 @@ set_engine(
 )
 ```
 
-What you need to do is add another "import" with the path and name of your engine file, after the three that are already in there. So if your engine file is in the "part-library/engines" folder and is called "my_engine.mr", you would add `import "part-library/engines/my_engine.mr"`.
+What you need to do is add another "import" with the path and name of your engine file, after the three that are already in there. So if your engine file is in the "part-library/engines" folder and is called "my_engine.mr", you would add:
 
-The final step is to actually tell The Engine Simulator to use your engine, by replacing the text that comes after `engine:` at the bottom of the file. This is where you put your engine's internal name, followed by two parenthesis. For instance: If you wanted to use the 454 v8 engine shown in Ange's first YouTube video about The Engine Simulator, since that engine is already imported (see line 3), simply change the `engine:` line like so: `engine: video_engine_454_04()`.
+```Java
+import "part-library/engines/my_engine.mr"
+```
+
+The final step is to actually tell The Engine Simulator to use your engine, by replacing the text that comes after `engine:` at the bottom of the file. This is where you put your engine's internal name, followed by two parenthesis. For instance: If you wanted to use the 454 v8 engine shown in Ange's first YouTube video about The Engine Simulator, since that engine is already imported (see line 3), simply change the `engine:` line like so:
+
+```Java
+set_engine(
+    engine: video_engine_454_04()
+)
+```
 
 Save and close test.mr, and launch The Engine Simulator again.
 
