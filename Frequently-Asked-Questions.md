@@ -65,7 +65,7 @@ The physics and sound calculations can be very resource intensive, and not all c
 
 ### How do I change which engine to simulate? <a id="faq-change-engine"></a>
 
-There are several different engines included with The Engine Simulator, and you can find them in the folders "assets/part-library/engines" and "assets/video-scripts/454-tuning". All engines have an internal name in addition to its filename, and you need to know both to load one.
+There are several different engines included with The Engine Simulator, and you can find them in the folder "assets/engines". All engines have an internal name in addition to its filename, and you need to know both to load one.
 
 To find an engine's internal name, simply open its file in a text editor like Notepad, and find the section that looks like this:
 
@@ -81,22 +81,22 @@ public node video_engine_454_04 {
 
 It might not look _exactly_ the same in your file, but will always be the "public node" with the words "engine engine" inside it. In this example, the engine's internal name is "video_engine_454_04".
 
-Now that you have both the engine file name and internal name, go back to the "assets" folder and open the file "test.mr" in your text editor. It is going to look something like this:
+Now that you have both the engine file name and internal name, go back to the "assets" folder and open the file "main.mr" in your text editor. It is going to look something like this:
 
 ```Java
 import "engine_sim.mr"
 import "part-library/part_library.mr"
-import "video-scripts/454-tuning/engine_04.mr"
+import "engines/bmw/M52B28.mr"
 
 set_engine(
-    engine: kohler_ch750()
+    engine: M52B28()
 )
 ```
 
-What you need to do is add another "import" with the path and name of your engine file, after the three that are already in there. So if your engine file is in the "part-library/engines" folder and is called "my_engine.mr", you would add:
+What you need to do is add another "import" with the path and name of your engine file, after the three that are already in there. So if your engine file is in the "engines" folder and is called "my_engine.mr", you would add:
 
 ```Java
-import "part-library/engines/my_engine.mr"
+import "engines/my_engine.mr"
 ```
 
 The final step is to actually tell The Engine Simulator to use your engine, by replacing the text that comes after `engine:` at the bottom of the file. This is where you put your engine's internal name, followed by two parenthesis. For instance: If you wanted to use the 454 v8 engine shown in Ange's first YouTube video about The Engine Simulator, since that engine is already imported (see line 3), simply change the `engine:` line like so:
@@ -107,13 +107,13 @@ set_engine(
 )
 ```
 
-Save and close test.mr, and launch The Engine Simulator again.
+Save and close main.mr, and launch The Engine Simulator again.
 
 ***
 
 ### The application just closes when I try to open it. How do I fix it? <a id="faq-error"></a>
 
-You probably made a mistake when editing one of the files. Open the "bin/error_log.log" file in a text editor to see if there are any error messages. They will tell you which file and what line contains the mistake. For instance, if the error message starts with `test(6)`, then you have an error in test.mr on line 6.
+You probably made a mistake when editing one of the files. Open the "bin/error_log.log" file in a text editor to see if there are any error messages. They will tell you which file and what line contains the mistake. For instance, if the error message starts with `main(6)`, then you have an error in main.mr on line 6.
 
 ***
 
