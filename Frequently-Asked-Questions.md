@@ -67,7 +67,19 @@ The physics and sound calculations can be very resource intensive, and not all c
 
 There are several different engines included with The Engine Simulator, and you can find them in the folders "assets/part-library/engines" and "assets/video-scripts/454-tuning". All engines have an internal name in addition to its filename, and you need to know both to load one.
 
-To find an engine's internal name, simply open its file in a text editor like Notepad, and find a line that looks like `public node video_engine_454_04 {`. In this example, the engine's internal name is "video_engine_454_04". Some engines have multiple lines that look like this though, so make sure you pick the correct one.
+To find an engine's internal name, simply open its file in a text editor like Notepad, and find the section that looks like this:
+
+```Java
+public node video_engine_454_04 {
+    alias output __out: engine;
+
+    wires wires()
+
+    engine engine(
+        name: "Chev. 454 V8",
+```
+
+It might not look _exactly_ the same in your file, but will always be the "public node" with the words "engine engine" inside it. In this example, the engine's internal name is "video_engine_454_04".
 
 Now that you have both the engine file name and internal name, go back to the "assets" folder and open the file "test.mr" in your text editor. It is going to look something like this:
 
