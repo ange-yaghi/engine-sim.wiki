@@ -97,7 +97,7 @@ What you need to do is add another "import" with the path and name of your engin
 import "engines/audi/i5.mr"
 ```
 
-The final step is to actually tell The Engine Simulator to use your engine, by replacing the text that comes after `engine:` at the bottom of the file. This is where you put your engine's internal name, followed by two parenthesis. For instance: If you wanted to use the 454 v8 engine shown in Ange's first YouTube video about The Engine Simulator, since that engine is already imported (see line 3), simply change the `engine:` line like so:
+The final step is to actually tell The Engine Simulator to use your engine, by replacing the text that comes after `engine:` at the bottom of the file. This is where you put your engine's internal name, followed by two parenthesis:
 
 ```Java
 set_engine(
