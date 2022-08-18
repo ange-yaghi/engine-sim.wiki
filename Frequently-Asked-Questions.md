@@ -65,45 +65,43 @@ The physics and sound calculations can be very resource intensive, and not all c
 
 ### How do I change which engine to simulate? <a id="faq-change-engine"></a>
 
-There are several different engines included with The Engine Simulator, and you can find them in the folder "assets/engines". All engines have an internal name in addition to its filename, and you need to know both to load one.
+There are several different engines included with The Engine Simulator, and you can find them in the folder "assets/engines". All engines have a "node name" in addition to its filename, and you need to know both to load one.
 
-To find an engine's internal name, simply open its file in a text editor like Notepad, and find the section that looks like this:
+To find an engine's node name, simply open its file in a text editor like Notepad, and find the section that looks like this:
 
 ```Java
-public node video_engine_454_04 {
+public node audi_i5_2_2L {
     alias output __out: engine;
 
     wires wires()
 
     engine engine(
-        name: "Chev. 454 V8",
 ```
 
-It might not look _exactly_ the same in your file, but will always be the "public node" with the words "engine engine" inside it. In this example, the engine's internal name is "video_engine_454_04".
+It might not look _exactly_ the same in your file, but will always be the "public node" with the words "engine engine" inside it. In this example, the engine's node name is "audi_i5_2_2L".
 
 Now that you have both the engine file name and internal name, go back to the "assets" folder and open the file "main.mr" in your text editor. It is going to look something like this:
 
 ```Java
 import "engine_sim.mr"
-import "part-library/part_library.mr"
-import "engines/bmw/M52B28.mr"
+import "engines/kohler/kohler_ch750.mr"
 
 set_engine(
-    engine: M52B28()
+    engine: kohler_ch750()
 )
 ```
 
-What you need to do is add another "import" with the path and name of your engine file, after the three that are already in there. So if your engine file is in the "engines" folder and is called "my_engine.mr", you would add:
+What you need to do is add another "import" with the path and name of your engine file, after the three that are already in there. So if your engine file is in the "engines/audi" folder and is called "i5.mr", you would add:
 
 ```Java
-import "engines/my_engine.mr"
+import "engines/audi/i5.mr"
 ```
 
 The final step is to actually tell The Engine Simulator to use your engine, by replacing the text that comes after `engine:` at the bottom of the file. This is where you put your engine's internal name, followed by two parenthesis. For instance: If you wanted to use the 454 v8 engine shown in Ange's first YouTube video about The Engine Simulator, since that engine is already imported (see line 3), simply change the `engine:` line like so:
 
 ```Java
 set_engine(
-    engine: video_engine_454_04()
+    engine: audi_i5_2_2L()
 )
 ```
 
