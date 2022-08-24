@@ -1,3 +1,9 @@
+[![How to Change Engines](https://img.youtube.com/vi/0uEAuJ5BjGY/0.jpg)](https://www.youtube.com/watch?v=0uEAuJ5BjGY)
+
+👆 Click for YouTube video, or keep reading.
+
+***
+
 There are several different engines included with The Engine Simulator, and you can find them in the folder "assets/engines". All engines have a "node name" in addition to their filename, and you need to know both to load one.
 
 To find an engine's node name, simply open its file in a text editor like Notepad, and find the section that looks like this:
