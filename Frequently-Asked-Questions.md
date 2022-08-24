@@ -32,20 +32,24 @@ Here are all the valid actions:
 | A | Toggle ignition |
 | S | Hold for starter |
 | D | Enable dyno |
+| H | Enable RPM hold (see below for instructions) |
+| G + Scroll | Change hold speed |
 | F | Enter fullscreen mode |
+| I | Display dyno stats in the information panel |
 | Shift | Clutch (hold spacebar to slowly engage/disengage) |
 | Up Arrow | Up Gear | 
 | Down Arrow | Down Gear | 
 | Z + Scroll | Volume |
 | X + Scroll | Convolution Level |
-| C + Scroll | High freq gain |
-| V + Scroll | Low freq noise |
-| B + Scroll | High freq noise |
-| N + Scroll | Simulation freq |
+| C + Scroll | High frequency gain |
+| V + Scroll | Low frequency noise |
+| B + Scroll | High frequency noise |
+| N + Scroll | Simulation frequency |
 | M | Increase View Layer |
 | , | Decrease View Layer |
 | Escape | Exit the program |
 | Q, W, E, R | Change throttle position |
+| Space + Scroll | Fine throttle adjustment |
 | 1, 2, 3, 4, 5 | Simulation time warp |
 | Tab | Change screen |
 
