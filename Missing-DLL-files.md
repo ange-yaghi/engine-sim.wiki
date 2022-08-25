@@ -1,4 +1,4 @@
-If The Engine Simulator fails to start, and gives you an error message about one ore more missing DLL files, that probably means you're missing one or more of the required runtime libraries it depends on. See the following table for links to their installers.
+If The Engine Simulator fails to start, and gives you an error message about one or more missing DLL files, that probably means you're missing one or more of the required runtime libraries it depends on. See the following table for links to their installers.
 
 | DLL file      | Generic | For nVidia GPUs | For AMD GPUs | For Intel GPUs |
 |---------------|---------|-----------------|--------------|----------------|
