@@ -4,7 +4,8 @@
 * [How do I shift (smoothly)?](#faq-shifting)
 * [All or some engines make The Engine Simulator lag or jerk, or the sound keeps repeating. How do I fix it?](#faq-performance)
 * [How do I change which engine to simulate?](#faq-change-engine)
-* [The application just closes when I try to open it. How do I fix it?](#faq-error)
+* [The Engine Simulator crashes with an error message about one or more missing DLL files. What do I do?](#faq-dll)
+* [The Engine Simulator just closes when I try to open it. How do I fix it?](#faq-error)
 * [How do I compile my own version of The Engine Simulator?](#faq-compile)
 
 ***
@@ -73,7 +74,13 @@ The physics and sound calculations can be very resource intensive, and not all c
 
 ***
 
-### The application just closes when I try to open it. How do I fix it? <a id="faq-error"></a>
+### The Engine Simulator crashes with an error message about one or more missing DLL files. What do I do? <a id="faq-dll"></a>
+
+Please see [this page](https://github.com/ange-yaghi/engine-sim/wiki/Missing-DLL-files) for information about missing DLL files.
+
+***
+
+### The Engine Simulator just closes when I try to open it. How do I fix it? <a id="faq-error"></a>
 
 You probably made a mistake when editing one of the files. Open the "bin/error_log.log" file in a text editor to see if there are any error messages. They will tell you which file and what line contains the mistake. For instance, if the error message starts with `main(6)`, then you have an error in main.mr on line 6.
 
