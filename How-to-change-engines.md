@@ -26,7 +26,7 @@ import "engine_sim.mr"
 import "engines/kohler/kohler_ch750.mr"
 
 set_engine(
-    engine: kohler_ch750()
+    kohler_ch750()
 )
 ```
 
@@ -40,7 +40,7 @@ The final step is to actually tell The Engine Simulator to use your engine, by r
 
 ```Java
 set_engine(
-    engine: audi_i5_2_2L()
+    audi_i5_2_2L()
 )
 ```
 
