@@ -1,4 +1,4 @@
-The Engine Simulator outputs error messages into the file "bin/error_log.log", and this log is crucial to understand where you might have made a mistake if it crashes.
+The Engine Simulator outputs error messages into the file "bin/error_log.log", and this log is crucial to understanding where you might have made a mistake if it crashes.
 
 ## Understanding the error log
 
