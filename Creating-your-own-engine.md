@@ -1,0 +1,1 @@
+This article is going to take a while to write. In the mean time, check out [this video on fillman86's channel](https://youtu.be/cXrLj42zdeI) where he and Ange build an engine from scratch.
