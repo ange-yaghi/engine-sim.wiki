@@ -2,6 +2,7 @@
 * [How do I launch The Engine Simulator?](#faq-launch)
 * [How do I start and control the engine?](#faq-controls)
 * [How do I shift (smoothly)?](#faq-shifting)
+* [Why does the engine stop when I try to put it into gear?](#faq-stall)
 * [All or some engines make The Engine Simulator lag or jerk, or the sound keeps repeating. How do I fix it?](#faq-performance)
 * [How do I change which engine to simulate?](#faq-change-engine)
 * [The Engine Simulator crashes with an error message about one or more missing DLL files. What do I do?](#faq-dll)
@@ -59,6 +60,12 @@ Here are all the valid actions:
 ### How do I shift (smoothly)? <a id="faq-shifting"></a>
 
 Press and hold space to smooth inputs, then press and hold shift to disengage the clutch. Shift up or down using arrows up or down, then release shift while still holding space. And finally, release space.
+
+***
+
+### Why does the engine stop when I try to put it into gear? <a id="faq-stall"></a>
+
+Not all engines were made to power vehicles, and some of them, like the Kohler ch750, are simply too weak to go into gear.
 
 ***
 
