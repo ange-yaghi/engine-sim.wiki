@@ -7,6 +7,7 @@
 * [How do I change which engine to simulate?](#faq-change-engine)
 * [The Engine Simulator crashes with an error message about one or more missing DLL files. What do I do?](#faq-dll)
 * [The Engine Simulator just closes when I try to open it. How do I fix it?](#faq-error)
+* [How do I create my own engines?](#faq-create-engine)
 * [How do I compile my own version of The Engine Simulator?](#faq-compile)
 
 ***
@@ -90,6 +91,12 @@ Please see [this page](https://github.com/ange-yaghi/engine-sim/wiki/Missing-DLL
 ### The Engine Simulator just closes when I try to open it. How do I fix it? <a id="faq-error"></a>
 
 Check out [this page](https://github.com/ange-yaghi/engine-sim/wiki/How-to-read-the-error-log) to learn about reading the error log.
+
+***
+
+### How do I create my own engines? <a id="faq-create-engine"></a>
+
+The process of creating your new engines is described in [this article](https://github.com/ange-yaghi/engine-sim/wiki/Creating-your-own-engine).
 
 ***
 
