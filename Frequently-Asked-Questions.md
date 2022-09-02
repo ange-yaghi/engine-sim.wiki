@@ -82,7 +82,7 @@ Please see [this page](https://github.com/ange-yaghi/engine-sim/wiki/Missing-DLL
 
 ### The Engine Simulator just closes when I try to open it. How do I fix it? <a id="faq-error"></a>
 
-You probably made a mistake when editing one of the files. Open the "bin/error_log.log" file in a text editor to see if there are any error messages. They will tell you which file and what line contains the mistake. For instance, if the error message starts with `main(6)`, then you have an error in main.mr on line 6.
+Check out [this page](https://github.com/ange-yaghi/engine-sim/wiki/How-to-read-the-error-log) to learn about reading the error log.
 
 ***
 
