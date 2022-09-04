@@ -96,7 +96,7 @@ Check out [this page](https://github.com/ange-yaghi/engine-sim/wiki/How-to-read-
 
 ### How do I create my own engines? <a id="faq-create-engine"></a>
 
-The process of creating your new engines is described in [this article](https://github.com/ange-yaghi/engine-sim/wiki/Creating-your-own-engine).
+The process of creating new engines is described in [this article](https://github.com/ange-yaghi/engine-sim/wiki/Creating-your-own-engine).
 
 ***
 
