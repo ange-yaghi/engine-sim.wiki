@@ -50,6 +50,7 @@ Here are all the valid actions:
 | N + Scroll | Simulation frequency |
 | M | Increase View Layer |
 | , | Decrease View Layer |
+| Enter | Reload engine script |
 | Escape | Exit the program |
 | Q, W, E, R | Change throttle position |
 | Space + Scroll | Fine throttle adjustment |
