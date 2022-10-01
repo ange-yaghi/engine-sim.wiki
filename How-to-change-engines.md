@@ -19,15 +19,15 @@ public node audi_i5_2_2L {
 
 It might not look _exactly_ the same in your file, but will always be the "public node" with the words "engine engine" inside it. In this example, the engine's node name is "audi_i5_2_2L".
 
-Now that you have both the engine file name and internal name, go back to the "assets" folder and open the file "main.mr" in your text editor. It is going to look something like this:
+Now that you have both the engine file name and node name, go back to the "assets" folder and open the file "main.mr" in your text editor. It is going to look something like this:
 
 ```Java
 import "engine_sim.mr"
-import "engines/kohler/kohler_ch750.mr"
+import "themes/default.mr"
+import "engines/atg-video-2/01_subaru_ej25_eh.mr"
 
-set_engine(
-    kohler_ch750()
-)
+use_default_theme()
+main()
 ```
 
 What you need to do is add another "import" with the path and name of your engine file, after the three that are already in there. So if your engine file is in the "engines/audi" folder and is called "i5.mr", you would add:
@@ -36,7 +36,7 @@ What you need to do is add another "import" with the path and name of your engin
 import "engines/audi/i5.mr"
 ```
 
-The final step is to actually tell The Engine Simulator to use your engine, by replacing the text that goes inside `set_engine()` at the bottom of the file. This is where you put your engine's internal name, followed by two parenthesis:
+The final step is to actually tell The Engine Simulator to use your engine, by replacing the text `main()` with `set_engine()` at the bottom of the file, and placing your engine's node name between the parenthesis, followed by another two parenthesis:
 
 ```Java
 set_engine(
@@ -45,3 +45,5 @@ set_engine(
 ```
 
 Save and close main.mr, and launch The Engine Simulator again.
+
+**Note:** If an engine file has a node named "main", like the default Subaru EJ25, you should always use that instead of `set_engine()`.
