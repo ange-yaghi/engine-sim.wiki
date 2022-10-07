@@ -19,3 +19,7 @@ A mod for the mod loader that lets you record engine sounds from The Engine Simu
 ### [Vojka's fork](https://github.com/vladvoicux64/engine-sim-vlad-s/)
 
 A fork with built-in engine switching functionality.
+
+### [ItsameAsh's Engine Hoist](https://github.com/sta0003/EngineHoist/)
+
+A GUI application for changing engines.
