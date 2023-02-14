@@ -15,7 +15,7 @@
 
 ### Where do I download The Engine Simulator? <a id="faq-download"></a>
 
-From the [Releases page](https://github.com/ange-yaghi/engine-sim/releases).
+From the [Releases page](https://github.com/Engine-Simulator/engine-sim-community-edition/releases).
 
 ***
 
